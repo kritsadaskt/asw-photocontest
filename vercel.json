@@ -6,6 +6,48 @@
   "outputDirectory": "site",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/", "destination": "/photocontest/", "permanent": false }
+    {
+      "source": "/",
+      "destination": "/photocontest/",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/photocontest/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/photocontest/(2023|2024|2025)/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/photocontest/thumbs/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/photocontest/years.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300"
+        }
+      ]
+    }
   ]
 }
