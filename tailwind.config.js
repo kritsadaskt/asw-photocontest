@@ -1,28 +1,16 @@
+import headlessui from '@headlessui/tailwindcss'
+
 /** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: [
-    "./src/**/*.{js,jsx,ts,tsx}",
-  ],
+export default {
+  content: ['./index.html', './src/**/*.{vue,js}'],
   theme: {
     fontFamily: {
-      'db' : ['DB Heavent', 'sans-serif'],
-      'gotham' : ['Gotham Bold', 'sans-serif'],
+      db: ['DB Heavent', 'sans-serif'],
+      gotham: ['Gotham Bold', 'sans-serif'],
     },
     extend: {
-      gridTemplateRows: {
-        '8': 'repeat(8, minmax(0, 1fr))',
-      },
-      gridRow: {
-        'span-2': 'span 2 / span 2',
-      }
+      colors: { primary: '#f76200' },
     },
-    extend: {
-      colors: {
-        'primary': '#f76200',
-      }
-    }
   },
-  plugins: [
-    require('@headlessui/tailwindcss'),
-  ],
+  plugins: [headlessui],
 }
