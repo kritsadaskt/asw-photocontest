@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-import { readdirSync, readFileSync, mkdirSync, copyFileSync } from 'node:fs'
+import { readdirSync, readFileSync, mkdirSync, copyFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 // App is served from https://assetwise.co.th/photocontest/
@@ -20,6 +20,15 @@ function yearEntryPages() {
         mkdirSync(join('dist', y), { recursive: true })
         copyFileSync('dist/index.html', join('dist', y, 'index.html'))
       }
+
+      // years.json: read at runtime by the footer of the frozen React years (2023-2025)
+      // so they list every year without being rebuilt. Newest year lives at /photocontest/.
+      const frozen = (readFileSync(join(dir, 'index.js'), 'utf8').match(/frozenYears\s*=\s*\[([^\]]*)\]/)?.[1] ?? '')
+        .split(',').map((s) => s.trim()).filter(Boolean)
+      const all = [...new Set([...frozen, ...years])].map(Number).sort((a, b) => a - b)
+      const latest = all[all.length - 1]
+      const list = all.map((year) => ({ year, href: year === latest ? '/photocontest/' : `/photocontest/${year}/` }))
+      writeFileSync('dist/years.json', JSON.stringify(list, null, 2) + '\n')
     },
   }
 }
