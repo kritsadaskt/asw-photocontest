@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/photocontest/2023/static/css/main.2ebcc002.css",
+    "main.js": "/photocontest/2023/static/js/main.591b7ae6.js",
+    "static/js/525.3ad2218d.chunk.js": "/photocontest/2023/static/js/525.3ad2218d.chunk.js",
+    "static/media/07062023_ASW_PhotoContest_Desktop-2730x1380-.jpeg": "/photocontest/2023/static/media/07062023_ASW_PhotoContest_Desktop-2730x1380-.31e1bba742a2958ee75e.jpeg",
+    "static/media/07062023_ASW_PhotoContest_Mobile-.jpeg": "/photocontest/2023/static/media/07062023_ASW_PhotoContest_Mobile-.d0af97327ffb84984c56.jpeg",
+    "static/media/DB Heavent Bd v3.2.1.ttf": "/photocontest/2023/static/media/DB Heavent Bd v3.2.1.08dacd2b648c41eb16de.ttf",
+    "static/media/DB Heavent Med v3.2.1.ttf": "/photocontest/2023/static/media/DB Heavent Med v3.2.1.12694ca4721f45ba41ba.ttf",
+    "static/media/DB Heavent Blk v3.2.1.ttf": "/photocontest/2023/static/media/DB Heavent Blk v3.2.1.ade36812bdb3261dbe08.ttf",
+    "static/media/DB Heavent v3.2.ttf": "/photocontest/2023/static/media/DB Heavent v3.2.d0171552a1050654b17f.ttf",
+    "static/media/Gotham-Bold.otf": "/photocontest/2023/static/media/Gotham-Bold.bdb2592ac622b4907878.otf",
+    "static/media/colorful-bkk-logo.png": "/photocontest/2023/static/media/colorful-bkk-logo.4383cc5e679ea046012a.png",
+    "static/media/rpst-logo.png": "/photocontest/2023/static/media/rpst-logo.9e60933cbc44dba42729.png",
+    "static/media/asw-logo-sq.png": "/photocontest/2023/static/media/asw-logo-sq.466ed350a9f55919dc2d.png",
+    "index.html": "/photocontest/2023/index.html",
+    "main.2ebcc002.css.map": "/photocontest/2023/static/css/main.2ebcc002.css.map",
+    "main.591b7ae6.js.map": "/photocontest/2023/static/js/main.591b7ae6.js.map",
+    "525.3ad2218d.chunk.js.map": "/photocontest/2023/static/js/525.3ad2218d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2ebcc002.css",
+    "static/js/main.591b7ae6.js"
+  ]
+}

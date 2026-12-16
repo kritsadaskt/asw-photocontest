@@ -1,0 +1,23 @@
+// Cloudflare Workers (static assets). Deploy: npm run deploy
+// The folder `site/` contains `photocontest/…` so the URL path equals the folder path.
+//
+// NOTE: no production route is configured here on purpose. Until you add one, the site is only
+// reachable at https://asw-photocontest.<your-subdomain>.workers.dev/photocontest/ .
+// To go live add (dashboard: Workers & Pages > asw-photocontest > Settings > Domains & Routes):
+//   assetwise.co.th/photocontest/*   (zone assetwise.co.th)
+//   assetwise.co.th/photocontest     (without trailing slash, otherwise it falls through to WordPress)
+// or uncomment the "routes" block below and deploy again.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "asw-photocontest",
+  "compatibility_date": "2026-04-01",
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+  // ,"routes": [
+  //   { "pattern": "assetwise.co.th/photocontest/*", "zone_name": "assetwise.co.th" },
+  //   { "pattern": "assetwise.co.th/photocontest",   "zone_name": "assetwise.co.th" }
+  // ]
+}

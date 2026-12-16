@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/photocontest/2024/static/css/main.ec79f973.css",
+    "main.js": "/photocontest/2024/static/js/main.205b88ef.js",
+    "static/js/525.3ad2218d.chunk.js": "/photocontest/2024/static/js/525.3ad2218d.chunk.js",
+    "static/media/ASW-PHOTOCONTEST-DESKTOP_2024.jpg": "/photocontest/2024/static/media/ASW-PHOTOCONTEST-DESKTOP_2024.56f970c05e312b3ddcc0.jpg",
+    "static/media/ASW-PHOTOCONTEST-MOBILE_2024.jpg": "/photocontest/2024/static/media/ASW-PHOTOCONTEST-MOBILE_2024.1c7bf5895a12f70049e7.jpg",
+    "static/media/DB Heavent Bd v3.2.1.ttf": "/photocontest/2024/static/media/DB Heavent Bd v3.2.1.08dacd2b648c41eb16de.ttf",
+    "static/media/DB Heavent Med v3.2.1.ttf": "/photocontest/2024/static/media/DB Heavent Med v3.2.1.12694ca4721f45ba41ba.ttf",
+    "static/media/DB Heavent Blk v3.2.1.ttf": "/photocontest/2024/static/media/DB Heavent Blk v3.2.1.ade36812bdb3261dbe08.ttf",
+    "static/media/DB Heavent v3.2.ttf": "/photocontest/2024/static/media/DB Heavent v3.2.d0171552a1050654b17f.ttf",
+    "static/media/Gotham-Bold.otf": "/photocontest/2024/static/media/Gotham-Bold.bdb2592ac622b4907878.otf",
+    "static/media/rpst-logo.png": "/photocontest/2024/static/media/rpst-logo.9e60933cbc44dba42729.png",
+    "static/media/asw-logo-sq.png": "/photocontest/2024/static/media/asw-logo-sq.466ed350a9f55919dc2d.png",
+    "index.html": "/photocontest/2024/index.html",
+    "main.ec79f973.css.map": "/photocontest/2024/static/css/main.ec79f973.css.map",
+    "main.205b88ef.js.map": "/photocontest/2024/static/js/main.205b88ef.js.map",
+    "525.3ad2218d.chunk.js.map": "/photocontest/2024/static/js/525.3ad2218d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec79f973.css",
+    "static/js/main.205b88ef.js"
+  ]
+}
